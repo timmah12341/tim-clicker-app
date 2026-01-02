@@ -5,7 +5,7 @@
      crossorigin="anonymous"></script>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Timtoday — Somtoday Mod</title>
+  <title>Tim Clicker App versie</title>
   <meta name="description" content="Timtoday — aangepaste Somtoday-mod. Download, bekijk screenshots en contacteer de maker.">
   <style>
     :root{
@@ -80,84 +80,17 @@
       </div>
     </header>
 
-    <main class="grid">
-      <section>
-        <div class="card hero">
-          <h2>Over Timtoday</h2>
-          <p style="color:var(--muted)">Timtoday is een mod voor Somtoday die kleine UI-verbeteringen en visuele thema's toevoegt zonder functies te verbreken. Ontworpen met compatibiliteit en eenvoud in gedachte.</p>
-
-          <div class="feature-list">
-            <div class="feature"><div class="dot"></div><div><strong>Donkere modus</strong><div class="meta-row">Visueel thema dat prettig is voor nachtsessies</div></div></div>
-            <div class="feature"><div class="dot"></div><div><strong>Verbeterde agenda</strong><div class="meta-row">Snellere navigatie en duidelijkere deadlines</div></div></div>
-            <div class="feature"><div class="dot"></div><div><strong>Instelbare notificaties</strong><div class="meta-row">Eenvoudig in- en uitschakelen per vak</div></div></div>
-          </div>
-
-          <div id="screenshots">
-            <h3 style="margin-top:14px;margin-bottom:8px">Screenshots & foto's</h3>
-            <div class="gallery card" aria-label="Galerij">
-              <!-- Plaats uw afbeelding-bestanden in de map 'assets' en vervang de src's -->
-              <img src="somtoday1.png" alt="Screenshot 1">
-              <img src="somtoday2.png" alt="Screenshot 2">
-              <img src="somtoday3.png" alt="Screenshot 3">
-            </div>
-          </div>
-
-          <h3 style="margin-top:14px">Installatie</h3>
-          <ol style="color:var(--muted);margin-top:6px">
-            <li>Download het pakket van de knop aan de rechterzijde.</li>
-            <li>Pak het zip-bestand uit en volg de meegeleverde README.</li>
-            <li>Zorg voor een back-up van je huidige Somtoday-instellingen alvorens te installeren.</li>
-          </ol>
-
-        </div>
-
-        <div class="card" style="margin-top:14px">
-          <h3>Contact</h3>
-          <p style="color:var(--muted);margin:6px 0 0 0">Voor vragen of bugrapporten: https://github.com/dumb-project/isssues </p>
-        </div>
-      </section>
-
       <aside class="sidebar">
         <div class="card download-box" id="download">
           <h3>Download</h3>
           <div class="meta-row"><span>Versie</span><span>v0.02</span></div>
           <div class="meta-row"><span>Gemaakt</span><span>Okt 18, 2025</span></div>
           <p style="color:var(--muted);margin:6px 0 0 0">Het installatiemenu bevat instructies, changelog en systeemvereisten.</p>
-          <a class="btn" href="https://github.com/timmah12341/dumb-project/blob/main/README.md">Download .zip</a>
+          <a class="btn" href="https://github.com/timmah12341/tim-clicker-app/TIM-CLICKER-APP.apk">Download .zip</a>
         </div>
 
-        <div class="card" style="margin-top:12px">
-          <h4>Specificaties</h4>
-          <ul style="color:var(--muted);margin:6px 0 0 0;padding-left:18px">
-            <li>Compatibel met Somtoday 2024+</li>
-            <li>Geen root-toegang vereist</li>
-            <li>Minimalistische configuratie</li>
-          </ul>
-        </div>
 
     <footer>
-      &copy; 2025 Timtoday
+      &copy; 2026 Tim Clicker
     </footer>
   </div>
-
-  <script>
-    // Logo preview: wanneer een bestand geselecteerd wordt, toon deze in de logo-box
-    const logoUpload = document.getElementById('logoUpload');
-    const logoImg = document.getElementById('logoImg');
-    const logoBox = document.getElementById('logoBox');
-
-    logoUpload.addEventListener('change', (e)=>{
-      const file = e.target.files[0];
-      if(!file) return;
-      const reader = new FileReader();
-      reader.onload = ()=>{
-        logoImg.src = reader.result;
-      }
-      reader.readAsDataURL(file);
-    });
-
-    // Kleine verbetering: klik op logo-box opent file picker
-    logoBox.addEventListener('click', ()=>logoUpload.click());
-  </script>
-</body>
-</html>
